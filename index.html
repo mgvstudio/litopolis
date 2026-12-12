@@ -83,10 +83,40 @@ img[src*="img/web/acab-"]{width:100%;aspect-ratio:1/1;object-fit:cover;border-ra
 .hero-1 .hero-content h6{color:#ffe600!important}
 .feature-box-items:nth-child(n){border-bottom:4px solid #00aeef}
 .col-xl-4:nth-child(2) .feature-box-items{border-bottom-color:#ec008c}.col-xl-4:nth-child(3) .feature-box-items{border-bottom-color:#ffe600}
-.product-image img,img[src*="img/prinoz/"]{background:#eef3fb}
+.product-image img,img[src*="img/catalogo/"]{background:#eef3fb}
 .product-box-items .product-image{background:#eef3fb;border-radius:16px}
-img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;object-fit:cover}
+img[src*="img/web/acab-"],img[src*="catalogo/"][alt^="Acabado"]{aspect-ratio:1/1;object-fit:cover}
 .portfolio-image img{object-fit:cover}
+:focus-visible{outline:2px solid #00aeef;outline-offset:3px;border-radius:4px}
+.section-title h2{letter-spacing:-.02em;line-height:1.15;color:#0a0a0a}
+.section-title h6{text-transform:none!important;letter-spacing:.01em;font-weight:700}
+.about-content .icon-box-items{background:#fff;border:1px solid rgba(10,10,10,.08);border-radius:18px;padding:24px;height:100%;box-shadow:0 8px 24px rgba(10,10,10,.04);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.about-content .icon-box-items:hover,.about-content .icon-box-items.active{border-color:rgba(0,174,239,.35);box-shadow:0 16px 36px rgba(0,174,239,.1);transform:translateY(-4px)}
+.feature-box-items-2{background:#fff;border:1px solid rgba(10,10,10,.07);border-radius:20px;padding:28px 22px;height:100%;box-shadow:0 8px 24px rgba(10,10,10,.04);transition:transform .3s ease,box-shadow .3s ease}
+.feature-box-items-2:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(10,10,10,.09)}
+.feature-box-items-2 .icon{background:rgba(0,174,239,.12)!important}
+.feature-box-items-2 .icon.bg-2{background:rgba(236,0,140,.12)!important}
+.feature-box-items-2 .icon.bg-3{background:rgba(255,230,0,.22)!important}
+.feature-box-items-2 .icon.bg-4{background:rgba(10,10,10,.08)!important}
+.feature-box-items-2 .content h3{font-size:19px;font-weight:700;color:#0a0a0a}
+.feature-box-items-2 .content p{font-size:14.5px;color:#525866;line-height:1.55}
+.portfolio-image-items .portfolio-image{border-radius:20px;overflow:hidden;position:relative;box-shadow:0 14px 34px rgba(10,10,10,.1)}
+.portfolio-image-items .portfolio-image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(10,10,10,.82) 100%);pointer-events:none}
+.portfolio-image-items .portfolio-image .portfolio-content{z-index:2}
+.counter-items .counter-title{background:linear-gradient(135deg,rgba(0,174,239,.14),rgba(0,174,239,.04))!important;border:1px solid rgba(0,174,239,.22);border-radius:24px!important}
+.counter-items .counter-title.bg-2{background:linear-gradient(135deg,rgba(236,0,140,.14),rgba(236,0,140,.04))!important;border-color:rgba(236,0,140,.22)}
+.counter-items .counter-title.bg-3{background:linear-gradient(135deg,rgba(255,230,0,.26),rgba(255,230,0,.07))!important;border-color:rgba(230,195,0,.35)}
+.counter-items .counter-title.bg-4{background:linear-gradient(135deg,rgba(10,10,10,.09),rgba(10,10,10,.03))!important;border-color:rgba(10,10,10,.15)}
+.counter-items p{color:#525866!important;font-weight:600!important}
+.pricing-box-items{border:1px solid rgba(10,10,10,.08)!important;border-radius:22px!important;box-shadow:0 10px 30px rgba(10,10,10,.05)!important;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.pricing-box-items:hover{transform:translateY(-8px);box-shadow:0 22px 48px rgba(0,174,239,.14)!important;border-color:rgba(0,174,239,.35)!important}
+.news-card-items{background:#fff;border:1px solid rgba(10,10,10,.07);border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(10,10,10,.05);transition:transform .35s ease,box-shadow .35s ease}
+.news-card-items:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(10,10,10,.1)}
+.cta-wrapper{background:#0a0a0a!important;background-image:radial-gradient(circle at 12% 20%,rgba(0,174,239,.28),transparent 45%),radial-gradient(circle at 88% 80%,rgba(236,0,140,.24),transparent 45%)!important;box-shadow:0 24px 60px rgba(10,10,10,.25)}
+.cta-wrapper .section-title h2,.cta-wrapper p{color:#fff!important}
+.cta-wrapper .theme-btn{background:#ffe600!important;color:#0a0a0a!important;font-weight:700;box-shadow:0 10px 24px rgba(255,230,0,.3)!important}
+.cta-wrapper .theme-btn:hover{background:#00aeef!important;color:#fff!important}
+@media(prefers-reduced-motion:reduce){.service-card-items,.product-box-items,.feature-box-items,.feature-box-items-2,.pricing-box-items,.news-card-items,.about-content .icon-box-items,.theme-btn,img{transition:none!important;animation:none!important}}
 </style></head>
 
 <body><noscript></noscript>
@@ -248,8 +278,8 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeInUp" data-wow-delay=".4s">
-                                <div class="hero-thumb"><img class="hero-main" src="img/prinoz/01.e0852f59.jpg" alt="Hot stamping dorado sobre cubierta negra" fetchpriority="high">
-                                    <div class="information-shape float-bob-x"><img class="hero-sub" src="img/prinoz/02.030fceb4.jpg" alt="Metalizado y relieve sobre empaque impreso" loading="lazy">
+                                <div class="hero-thumb"><img class="hero-main" src="img/catalogo/01.e0852f59.jpg" alt="Hot stamping dorado sobre cubierta negra" fetchpriority="high">
+                                    <div class="information-shape float-bob-x"><img class="hero-sub" src="img/catalogo/02.030fceb4.jpg" alt="Metalizado y relieve sobre empaque impreso" loading="lazy">
                                     </div>
                                 </div>
                             </div>
@@ -577,7 +607,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                 <div class="row">
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
+                                            <div class="product-image"><img src="img/catalogo/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -599,7 +629,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
+                                            <div class="product-image"><img src="img/catalogo/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -621,7 +651,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/03.5e713548.jpg" alt="Acabado: Hot stamping">
+                                            <div class="product-image"><img src="img/catalogo/03.5e713548.jpg" alt="Acabado: Hot stamping">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -643,7 +673,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
+                                            <div class="product-image"><img src="img/catalogo/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -665,7 +695,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
+                                            <div class="product-image"><img src="img/catalogo/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -687,7 +717,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
+                                            <div class="product-image"><img src="img/catalogo/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -709,7 +739,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
+                                            <div class="product-image"><img src="img/catalogo/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -731,7 +761,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
+                                            <div class="product-image"><img src="img/catalogo/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -757,7 +787,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                 <div class="row">
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
+                                            <div class="product-image"><img src="img/catalogo/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -779,7 +809,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
+                                            <div class="product-image"><img src="img/catalogo/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -801,7 +831,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/03.5e713548.jpg" alt="Acabado: Hot stamping">
+                                            <div class="product-image"><img src="img/catalogo/03.5e713548.jpg" alt="Acabado: Hot stamping">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -823,7 +853,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
+                                            <div class="product-image"><img src="img/catalogo/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -845,7 +875,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
+                                            <div class="product-image"><img src="img/catalogo/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -867,7 +897,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
+                                            <div class="product-image"><img src="img/catalogo/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -889,7 +919,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
+                                            <div class="product-image"><img src="img/catalogo/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -911,7 +941,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
+                                            <div class="product-image"><img src="img/catalogo/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -937,7 +967,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                 <div class="row">
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
+                                            <div class="product-image"><img src="img/catalogo/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -959,7 +989,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
+                                            <div class="product-image"><img src="img/catalogo/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -981,7 +1011,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/03.5e713548.jpg" alt="Acabado: Hot stamping">
+                                            <div class="product-image"><img src="img/catalogo/03.5e713548.jpg" alt="Acabado: Hot stamping">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1003,7 +1033,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
+                                            <div class="product-image"><img src="img/catalogo/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1025,7 +1055,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
+                                            <div class="product-image"><img src="img/catalogo/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1047,7 +1077,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
+                                            <div class="product-image"><img src="img/catalogo/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1069,7 +1099,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
+                                            <div class="product-image"><img src="img/catalogo/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1091,7 +1121,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
+                                            <div class="product-image"><img src="img/catalogo/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1117,7 +1147,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                 <div class="row">
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
+                                            <div class="product-image"><img src="img/catalogo/01.7ee5306d.jpg" alt="Acabado: Metalizado con barniz brillante">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1139,7 +1169,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
+                                            <div class="product-image"><img src="img/catalogo/01.f76dd653.jpg" alt="Acabado: Barniz a contraste">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1161,7 +1191,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/03.5e713548.jpg" alt="Acabado: Hot stamping">
+                                            <div class="product-image"><img src="img/catalogo/03.5e713548.jpg" alt="Acabado: Hot stamping">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1183,7 +1213,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
+                                            <div class="product-image"><img src="img/catalogo/04.c4f6201a.jpg" alt="Acabado: Alto relieve">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1205,7 +1235,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
+                                            <div class="product-image"><img src="img/catalogo/05.06e1b323.jpg" alt="Acabado: Metalizado holográfico">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1227,7 +1257,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
+                                            <div class="product-image"><img src="img/catalogo/07.3385decc.jpg" alt="Acabado: Laminado soft touch">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1249,7 +1279,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
+                                            <div class="product-image"><img src="img/catalogo/08.74aa17f2.jpg" alt="Acabado: Barniz a registro">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1271,7 +1301,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                     </div>
                                     <div class="col-xl-3 col-lg-4 col-md-6">
                                         <div class="product-box-items">
-                                            <div class="product-image"><img src="img/prinoz/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
+                                            <div class="product-image"><img src="img/catalogo/09.f9de7000.jpg" alt="Acabado: Impresión en acetato">
                                                 <ul class="product-icon d-grid align-items-center">
                                                     <li><button><i class="fa-sharp fa-regular fa-eye"></i></button></li>
                                                     <li><a href="shop-cart.html" aria-label="Agregar a cotización"><i class="fa-regular fa-star"></i></a></li>
@@ -1328,7 +1358,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                         <div class="row g-0">
                                             <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                                                 <div class="portfolio-image"><img
-                                                        src="img/prinoz/03.09e10891.jpg" alt="Acabado: Barniz a contraste con relieve"><a
+                                                        src="img/catalogo/03.09e10891.jpg" alt="Acabado: Barniz a contraste con relieve"><a
                                                         class="icon" href="project-details-3d-Genareted-Cate.html"><i
                                                             class="fa-solid fa-arrow-right"></i></a>
                                                     <div class="portfolio-content" style="transform: none;">
@@ -1340,7 +1370,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                             </div>
                                             <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                                                 <div class="portfolio-image"><img
-                                                        src="img/prinoz/02.c7b77d6d.jpg" alt="Acabado: Metalizado con barniz brillante"><a
+                                                        src="img/catalogo/02.c7b77d6d.jpg" alt="Acabado: Metalizado con barniz brillante"><a
                                                         class="icon" href="project-details-Reliable-quality.html"><i
                                                             class="fa-solid fa-arrow-right"></i></a>
                                                     <div class="portfolio-content" style="transform: none;">
@@ -1352,7 +1382,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                             </div>
                                             <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                                                 <div class="portfolio-image"><img
-                                                        src="img/prinoz/06.16d8147a.jpg" alt="Acabado: Hot stamping"><a
+                                                        src="img/catalogo/06.16d8147a.jpg" alt="Acabado: Hot stamping"><a
                                                         class="icon" href="project-details-Smooth-automation.html"><i
                                                             class="fa-solid fa-arrow-right"></i></a>
                                                     <div class="portfolio-content" style="transform: none;">
@@ -1364,7 +1394,7 @@ img[src*="img/web/acab-"],img[src*="prinoz/"][alt^="Acabado"]{aspect-ratio:1/1;o
                                             </div>
                                             <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                                                 <div class="portfolio-image"><img
-                                                        src="img/prinoz/11.71a8c5d1.jpg" alt="Acabado: Laminado soft touch"><a
+                                                        src="img/catalogo/11.71a8c5d1.jpg" alt="Acabado: Laminado soft touch"><a
                                                         class="icon" href="project-details-Local-fulfillment.html"><i
                                                             class="fa-solid fa-arrow-right"></i></a>
                                                     <div class="portfolio-content" style="transform: none;">

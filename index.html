@@ -117,6 +117,12 @@ img[src*="img/web/acab-"],img[src*="catalogo/"][alt^="Acabado"]{aspect-ratio:1/1
 .cta-wrapper .theme-btn{background:#ffe600!important;color:#0a0a0a!important;font-weight:700;box-shadow:0 10px 24px rgba(255,230,0,.3)!important}
 .cta-wrapper .theme-btn:hover{background:#00aeef!important;color:#fff!important}
 @media(prefers-reduced-motion:reduce){.service-card-items,.product-box-items,.feature-box-items,.feature-box-items-2,.pricing-box-items,.news-card-items,.about-content .icon-box-items,.theme-btn,img{transition:none!important;animation:none!important}}
+body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
+.service-image,.product-image,.portfolio-image,.hero-thumb{position:relative}
+.service-image::before,.product-image::before,.portfolio-image::before,.hero-thumb::before{content:"© LITOPOLIS · VISTA PREVIA";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Space Grotesk',sans-serif;letter-spacing:.18em;color:rgba(255,255,255,.26);text-shadow:0 1px 4px rgba(0,0,0,.45);transform:rotate(-24deg);pointer-events:none;z-index:3;white-space:nowrap}
+@media print{body{display:none!important}}
 </style></head>
 
 <body><noscript></noscript>
@@ -2027,7 +2033,8 @@ img[src*="img/web/acab-"],img[src*="catalogo/"][alt^="Acabado"]{aspect-ratio:1/1
 <div id="wa-bubble" role="status"><button id="wa-close" aria-label="Cerrar">&times;</button>¿Quieres más información?<a href="https://wa.me/525617219282?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20impresi%C3%B3n." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp →</a></div>
 <a id="wa-btn" href="https://wa.me/525617219282?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20impresi%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.800 1.500 5.600 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.100 1.200-4.300-.3-.4a10 10 0 0 1-1.500-5.300C5.600 10 10.300 5.400 16 5.400s10.400 4.600 10.400 10.200S21.700 25.800 16 25.800zm5.700-7.500c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.400 1 2.800 1.200 3c.2.200 2 3.100 4.900 4.300 1.800.8 2.500.8 3.400.7.500-.1 1.800-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg></a>
 </div>
-<script>(function(){var b=document.getElementById('wa-bubble');setTimeout(function(){if(!sessionStorage.getItem('wa-closed'))b.classList.add('show')},3000);document.getElementById('wa-close').onclick=function(){b.classList.remove('show');sessionStorage.setItem('wa-closed','1')}})();</script>
+<script>(function(){var b=document.getElementById('wa-bubble');setTimeout(function(){if(!sessionStorage.getItem('wa-closed'))b.classList.add('show')},3000);document.getElementById('wa-close').onclick=function(){b.classList.remove('show');sessionStorage.setItem('wa-closed','1')}})();
+(function(){var d=document;['contextmenu','dragstart','copy','cut','selectstart'].forEach(function(e){d.addEventListener(e,function(ev){if(ev.target&&/INPUT|TEXTAREA/.test(ev.target.tagName))return;ev.preventDefault()})});d.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase(),m=e.ctrlKey||e.metaKey;if(e.key==='F12'||(m&&(k==='u'||k==='s'||k==='p'||k==='c'))||(m&&e.shiftKey&&(k==='i'||k==='j'||k==='c'))){e.preventDefault();e.stopPropagation();return false}if(e.key==='PrintScreen'){d.body.style.filter='blur(14px)';setTimeout(function(){d.body.style.filter=''},1200)}})})();</script>
 </body>
 
 </html>

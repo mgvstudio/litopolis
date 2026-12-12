@@ -14,30 +14,38 @@
     <link href="static/css/main.4070e1f9.css" rel="stylesheet">
     <style data-emotion="css" data-s=""></style>
 <style>
-.hero-section.hero-1{background:#050505!important;overflow:hidden;position:relative;isolation:isolate}
-.hero-section.hero-1::before,.hero-section.hero-1::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none}
-.hero-section.hero-1::before{width:55vw;height:55vw;left:-12vw;top:-15vw;background:radial-gradient(circle,#00aeef 0,transparent 65%),radial-gradient(circle at 70% 70%,#ec008c 0,transparent 60%);animation:hero-blob1 16s ease-in-out infinite alternate}
-.hero-section.hero-1::after{width:50vw;height:50vw;right:-10vw;bottom:-18vw;background:radial-gradient(circle,#ffe600 0,transparent 62%),radial-gradient(circle at 30% 30%,#ffe600 0,transparent 60%);animation:hero-blob2 20s ease-in-out infinite alternate}
+.hero-section.hero-1{background:linear-gradient(135deg,#ffffff 0%,#f3f8fd 52%,#fdf3f8 100%)!important;overflow:hidden;position:relative;isolation:isolate;padding-top:165px!important;padding-bottom:96px!important}
+.hero-section.hero-1::before,.hero-section.hero-1::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(110px);opacity:.22;pointer-events:none}
+.hero-section.hero-1::before{width:44vw;height:44vw;left:-10vw;top:-12vw;background:radial-gradient(circle,#00aeef 0,transparent 70%)}
+.hero-section.hero-1::after{width:42vw;height:42vw;right:-10vw;bottom:-14vw;background:radial-gradient(circle,#ec008c 0,transparent 62%),radial-gradient(circle at 25% 25%,#ffe600 0,transparent 60%)}
 .hero-section.hero-1 .container{position:relative;z-index:1}
 .hero-section.hero-1 .scroll-down{display:none!important}
-.header-top-wrapper [class*="placeholder"],.header-top-wrapper [class*="singleValue"],.header-top-wrapper [class*="indicatorContainer"],.header-top-wrapper [class*="-control"] *{color:#fff!important}
-.header-top-wrapper svg{fill:#fff!important}
+.header-top-wrapper .nice-items{display:none!important}
 .hero-section.hero-1 .hero-content{position:relative}
-@keyframes hero-blob1{0%{transform:translate(0,0) scale(1)}50%{transform:translate(18vw,8vw) scale(1.25)}100%{transform:translate(6vw,22vw) scale(.9)}}
-@keyframes hero-blob2{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-20vw,-6vw) scale(1.2)}100%{transform:translate(-8vw,-20vw) scale(.95)}}
-.hero-section.hero-1 .container::before{content:"";position:absolute;inset:-200px -40px;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:60px 60px;animation:hero-grid 12s linear infinite;-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
-@keyframes hero-grid{to{background-position:60px 60px}}
-@media(prefers-reduced-motion:reduce){.hero-section.hero-1::before,.hero-section.hero-1::after,.hero-section.hero-1 .container::before{animation:none}}
-.hero-section.hero-1 .circle-shape,.hero-section.hero-1 .shape,.hero-section.hero-1 .shape-1,.hero-section.hero-1 .shape-2{display:none!important}
-.hero-1 .hero-content h1,.hero-1 .hero-content p,.hero-1 .hero-content .list li{color:#fff!important}
-.hero-1 .hero-content .list li i{color:#ffe600}
-.hero-1 .hero-content .theme-btn{background:#ffe600;color:#000;font-weight:700}
+.hero-section.hero-1 .container::before{content:"";position:absolute;inset:-160px -40px;z-index:-1;background-image:radial-gradient(rgba(15,23,42,.08) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse at center,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 25%,transparent 75%)}
+.hero-section.hero-1 .circle-shape,.hero-section.hero-1 .shape,.hero-section.hero-1 .shape-1,.hero-section.hero-1 .shape-2,.hero-section.hero-1 .vector-shape,.hero-section.hero-1 .circle-shape-2,.hero-section.hero-1 .arrow-shape{display:none!important}
+.hero-1 .hero-content h6{display:inline-flex!important;align-items:center;background:rgba(0,174,239,.12)!important;color:#007cb0!important;border:1px solid rgba(0,174,239,.25);border-radius:999px;padding:8px 18px!important;font-size:13px!important;font-weight:700;letter-spacing:.02em;margin-bottom:20px!important}
+.hero-1 .hero-content h1{color:#0a0a0a!important;font-size:clamp(2.4rem,4.4vw,3.75rem)!important;line-height:1.08!important;letter-spacing:-.03em!important;font-weight:800!important;margin-bottom:20px!important}
+.hero-1 .hero-content h1 span{color:#00aeef!important;position:relative;display:inline-block}
+.hero-1 .hero-content h1 span img{display:none!important}
+.hero-1 .hero-content h1 span::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:5px;border-radius:4px;background:linear-gradient(90deg,#00aeef,#ec008c,#ffe600);opacity:.85}
+.hero-1 .hero-content p{color:#475569!important;font-size:17px!important;line-height:1.65!important;max-width:48ch;margin-bottom:24px!important}
+.hero-1 .hero-content .list{margin-bottom:30px!important}
+.hero-1 .hero-content .list li{color:#1e293b!important;font-weight:600!important;font-size:15.5px!important;display:flex;align-items:center;gap:10px}
+.hero-1 .hero-content .list li i{width:24px;height:24px;border-radius:50%;background:rgba(0,174,239,.14)!important;color:#00aeef!important;display:inline-flex;align-items:center;justify-content:center;font-size:12px!important;flex-shrink:0}
+.hero-1 .hero-content .theme-btn{background:#0a0a0a!important;color:#fff!important;font-weight:700;padding:16px 34px!important;box-shadow:0 14px 30px rgba(10,10,10,.18)!important}
+.hero-1 .hero-content .theme-btn:hover{background:#00aeef!important;color:#fff!important;box-shadow:0 16px 32px rgba(0,174,239,.32)!important}
 .hero-1 .hero-thumb{width:100%!important;margin-left:0!important;margin-bottom:0!important;position:relative}
-.hero-1 .hero-thumb .hero-main{width:100%;height:480px;object-fit:cover;border-radius:24px;box-shadow:0 25px 60px rgba(0,0,0,.55);animation:hero-float 6s ease-in-out infinite}
-.hero-1 .hero-thumb .information-shape{display:block!important;position:absolute;left:-50px;bottom:-35px;right:auto;top:auto}
-.hero-1 .hero-thumb .hero-sub{width:200px;height:200px;object-fit:cover;border-radius:18px;border:5px solid #fff;box-shadow:0 15px 40px rgba(0,0,0,.5)}
-.hero-section.hero-1 .circle-shape,.hero-section.hero-1 .vector-shape,.hero-section.hero-1 .circle-shape-2,.hero-section.hero-1 .arrow-shape{display:none!important}
-.header-top-wrapper p,.header-top-wrapper p a,.header-top-wrapper .social-icon a,.header-top-wrapper .social-icon i{color:#fff!important}
+.hero-1 .hero-thumb .hero-main{width:100%;height:460px;object-fit:cover;object-position:center;border-radius:26px;border:1px solid rgba(15,23,42,.08);box-shadow:0 28px 60px rgba(15,23,42,.15)}
+.hero-1 .hero-thumb .information-shape{display:block!important;position:absolute;left:-32px;bottom:-28px;right:auto;top:auto;animation:none!important}
+.hero-1 .hero-thumb .hero-sub{width:176px;height:176px;object-fit:cover;border-radius:20px;border:6px solid #fff;box-shadow:0 18px 40px rgba(15,23,42,.18)}
+.header-section{background:#0a0a0a!important;border-top:3px solid transparent;border-image:linear-gradient(90deg,#00aeef 0 33%,#ec008c 33% 66%,#ffe600 66% 100%) 1}
+.header-top-wrapper{background:transparent!important;padding:8px 24px!important;font-size:13px!important}
+.header-top-wrapper p,.header-top-wrapper p a,.header-top-wrapper .social-icon a,.header-top-wrapper .social-icon i{color:rgba(255,255,255,.88)!important;font-size:13px!important}
+.header-top-wrapper .social-icon a:hover i{color:#00aeef!important}
+.header-section .header-1,#header-sticky{background:#fff!important;border-bottom:1px solid rgba(15,23,42,.08)!important;border-image:none!important;box-shadow:0 6px 24px rgba(15,23,42,.06)!important;border-radius:0!important}
+.header-1 .header-main{background:#fff!important;border-radius:0!important;box-shadow:none!important}
+@media(max-width:991px){.hero-section.hero-1{padding-top:140px!important;padding-bottom:64px!important}.hero-1 .hero-thumb .hero-main{height:300px}.hero-1 .hero-thumb .information-shape{left:12px;bottom:-18px}.hero-1 .hero-thumb .hero-sub{width:120px;height:120px}}
 .service-box-items .thumb img,.swiper-slide img[src*="img/web/proc-"]{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
 img[src*="img/web/acab-"]{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;background:#111}
 .feature-box-items{background:#fff;border:1px solid rgba(10,10,10,.07);border-radius:20px;padding:28px 24px;box-shadow:0 10px 30px rgba(10,10,10,.05);height:100%;align-items:flex-start}
@@ -45,9 +53,6 @@ img[src*="img/web/acab-"]{width:100%;aspect-ratio:1/1;object-fit:cover;border-ra
 .feature-box-items .icon i{font-size:26px;color:#fff}
 .portfolio-image img{width:100%;height:100%;object-fit:cover}
 @keyframes hero-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@media(max-width:991px){.hero-1 .hero-thumb .hero-main{height:320px}.hero-1 .hero-thumb .information-shape{left:10px}.hero-1 .hero-thumb .hero-sub{width:130px;height:130px}}
-.hero-1 .hero-thumb .hero-main{object-position:center}
-.hero-1 .hero-thumb .hero-sub{object-fit:cover}
 .service-slider .swiper-wrapper{align-items:stretch}
 .service-slider .swiper-slide{height:auto!important;display:flex}
 .service-card-items{background:#fff!important;border:1px solid rgba(10,10,10,.08)!important;border-radius:22px!important;overflow:hidden;box-shadow:0 10px 30px rgba(10,10,10,.06);display:flex;flex-direction:column;width:100%;height:100%;margin-top:16px!important;text-align:left!important;position:relative;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
@@ -74,13 +79,9 @@ img[src*="img/web/acab-"]{width:100%;aspect-ratio:1/1;object-fit:cover;border-ra
 .product-image,.portfolio-image{overflow:hidden;border-radius:16px}
 .theme-btn{border-radius:50px!important;background:#00aeef;color:#fff;box-shadow:0 10px 24px rgba(0,174,239,.3);transition:background .25s ease,box-shadow .25s ease,transform .25s ease}
 .theme-btn:hover{background:#ec008c;color:#fff;box-shadow:0 12px 28px rgba(236,0,140,.32);transform:translateY(-2px)}
-.hero-1 .hero-content .theme-btn{box-shadow:0 10px 25px rgba(255,230,0,.35)}
-.header-top-wrapper{background:#000!important}
-.header-section .header-1,#header-sticky{border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#00aeef 0 25%,#ec008c 25% 50%,#ffe600 50% 75%,#000 75% 100%) 1}
 .section-title h6{background:#ec008c!important;color:#fff!important;font-size:14px!important;letter-spacing:.05em;text-transform:uppercase;padding:10px 22px!important;box-shadow:0 8px 20px rgba(236,0,140,.25)}
 .section-title h2 span{color:#00aeef}
 .section-title h2 span img{bottom:-8px!important}
-.hero-1 .hero-content h6{color:#ffe600!important}
 .feature-box-items:nth-child(n){border-bottom:4px solid #00aeef}
 .col-xl-4:nth-child(2) .feature-box-items{border-bottom-color:#ec008c}.col-xl-4:nth-child(3) .feature-box-items{border-bottom-color:#ffe600}
 .product-image img,img[src*="img/catalogo/"]{background:#eef3fb}
@@ -143,9 +144,7 @@ img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
                                             href="https://x.com/litopolis" target="_blank" rel="noopener noreferrer"><i
                                                 class="fab fa-twitter"></i></a><a
                                             href="https://www.instagram.com/litopolis/" target="_blank" rel="noopener noreferrer"><i
-                                                class="fab fa-instagram"></i></a><a
-                                            href="https://www.facebook.com/impresos.litopolis.oficial"
-                                            target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a></div>
+                                                class="fab fa-instagram"></i></a></div>
                                     <div class="nice-items">
                                         <div class=" css-b62m3t-container"><span id="react-select-2-live-region"
                                                 class="css-7pg0cj-a11yText"></span><span aria-live="polite"
@@ -275,7 +274,7 @@ img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
                                                 src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAW4AAAAGAQMAAADZvOZPAAAAA1BMVEX0pxDpRtycAAAADElEQVQY02MYBTgAAAEaAAH2uzipAAAAAElFTkSuQmCC"
                                                 alt="" aria-hidden="true"></span></h1>
                                     <p class="wow fadeInUp" data-wow-delay=".5s">Somos una empresa mexicana con
-                                        cobertura nacional e internacional <br>especializada en artes gráficas.</p>
+                                        cobertura nacional e internacional especializada en artes gráficas.</p>
                                     <ul class="list wow fadeInUp" data-wow-delay=".7s">
                                         <li><i class="fa-sharp fa-solid fa-check"></i>Lo último en tecnología</li>
                                         <li><i class="fa-sharp fa-solid fa-check"></i>Personal altamente capacitado</li>
@@ -284,8 +283,8 @@ img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeInUp" data-wow-delay=".4s">
-                                <div class="hero-thumb"><img class="hero-main" src="img/catalogo/01.e0852f59.jpg" alt="Hot stamping dorado sobre cubierta negra" fetchpriority="high">
-                                    <div class="information-shape float-bob-x"><img class="hero-sub" src="img/catalogo/02.030fceb4.jpg" alt="Metalizado y relieve sobre empaque impreso" loading="lazy">
+                                <div class="hero-thumb"><img class="hero-main" src="img/hq/hero-main.jpg" alt="Prensa offset industrial imprimiendo pliegos a color CMYK" fetchpriority="high">
+                                    <div class="information-shape"><img class="hero-sub" src="img/hq/hero-sub.jpg" alt="Detalle de hot stamping dorado sobre empaque negro mate" loading="lazy">
                                     </div>
                                 </div>
                             </div>

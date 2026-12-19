@@ -48,12 +48,7 @@
       "addressRegion": "CDMX",
       "postalCode": "06880",
       "addressCountry": "MX"
-    },
-    "sameAs": [
-      "https://www.facebook.com/impresos.litopolis.oficial",
-      "https://x.com/litopolis",
-      "https://www.instagram.com/litopolis/"
-    ]
+    }
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -478,9 +473,6 @@
       </div>
       <div class="topbar-social">
         <span>La primera impresión jamás se olvida</span>
-        <a href="https://www.facebook.com/impresos.litopolis.oficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://x.com/litopolis" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://www.instagram.com/litopolis/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
       </div>
     </div>
   </div>
@@ -1129,25 +1121,9 @@
       </div>
       <div class="foot-bottom">
         <span>© 2026 Litopolis · Todos los derechos reservados</span>
-        <div style="display:flex;gap:14px">
-          <a href="https://www.facebook.com/impresos.litopolis.oficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://x.com/litopolis" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-          <a href="https://www.instagram.com/litopolis/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        </div>
       </div>
     </div>
   </footer>
-
-  <div id="wa-widget">
-    <div id="wa-bubble" role="status">
-      <button id="wa-close" aria-label="Cerrar">&times;</button>
-      ¿Quieres más información?
-      <a href="https://wa.me/525617219282?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20impresi%C3%B3n." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp →</a>
-    </div>
-    <a id="wa-btn" href="https://wa.me/525617219282?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20impresi%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-      <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.8 1.5 5.6 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.4 1.1 1.2-4.3-.3-.4a10 10 0 0 1-1.5-5.3C5.6 10 10.3 5.4 16 5.4s10.4 4.6 10.4 10.2S21.7 25.8 16 25.8zm5.7-7.5c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.5 8.5 0 0 1-4.2-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.5-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
-    </a>
-  </div>
 
   <script>
     (function(){
@@ -1210,10 +1186,6 @@
         var msg = 'Hola Litopolis, soy ' + n + '. Me interesa cotizar: ' + t + (q ? ' (' + q + ')' : '') + '.';
         window.open('https://wa.me/525617219282?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
       });
-
-      var b = d.getElementById('wa-bubble');
-      setTimeout(function(){ if (!sessionStorage.getItem('wa-closed')) b.classList.add('show'); }, 3000);
-      d.getElementById('wa-close').onclick = function(){ b.classList.remove('show'); sessionStorage.setItem('wa-closed', '1'); };
 
       ['contextmenu','dragstart','copy','cut','selectstart'].forEach(function(ev){
         d.addEventListener(ev, function(e){ if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return; e.preventDefault(); });
